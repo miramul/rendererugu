@@ -1,0 +1,32 @@
+{
+  "name": "instagram-dm-bot",
+  "version": "1.0.0",
+  "description": "Instagram DM Auto Reply Bot with Web Configuration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js",
+    "test": "echo \"Test endpoint available at /test\" && exit 0"
+  },
+  "keywords": [
+    "instagram",
+    "bot",
+    "dm",
+    "auto-reply",
+    "webhook"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "body-parser": "^1.20.2",
+    "axios": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/instagram-dm-bot.git"
+  }
+}
